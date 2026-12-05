@@ -19,8 +19,7 @@ session.headers.update(HEADERS)
 def get_html(url):
     response = session.get(url, timeout=30)
     response.raise_for_status()
-    response.encoding = response.apparent_encoding or "utf-8"
-    return BeautifulSoup(response.text, "html.parser")
+    return BeautifulSoup(response.content, "html.parser")
 
 
 def volume_number(title):
@@ -74,7 +73,14 @@ def release_date(soup):
                 if match:
                     return f"{int(match.group(1)):04d}-{int(match.group(2)):02d}-{int(match.group(3)):02d}"
 
-    # Pre-order pages show "2026/12/10(木) 配信予定" rather than a release-date field.
+    # The new pre-order product panel also carries a machine-readable date.
+    scheduled = soup.select_one(".t-c-product-main-action__price-date.--release time[datetime]")
+    if scheduled:
+        date = scheduled["datetime"].partition(" ")[0]
+        if re.fullmatch(r"20\d{2}-\d{2}-\d{2}", date):
+            return date
+
+    # Older pre-order pages show "2026/12/10(木) 配信予定" in the product text.
     text = soup.get_text(" ", strip=True)
     match = re.search(
         r"(20\d{2})\s*[/-]\s*(\d{1,2})\s*[/-]\s*(\d{1,2})\s*(?:\([^)]*\))?\s*配信予定",
@@ -105,6 +111,23 @@ def cover_image_url(soup):
     return None
 
 
+def series_products(soup):
+    """Read product links from the series results, including the former layout."""
+    anchors = soup.select("#js-list-main-content a.t-o-heading-book-title__link")
+    if not anchors:
+        anchors = soup.select("li.m-tile .m-book-item__title a")
+    for anchor in anchors:
+        href = anchor.get("href")
+        title = anchor.get_text(" ", strip=True)
+        if not href or not title:
+            continue
+        url = urlparse(urljoin(BASE, href))
+        if url.scheme == "https" and url.netloc == "bookwalker.jp" and re.fullmatch(
+            r"/de[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}/?", url.path
+        ):
+            yield title, f"{BASE}{url.path.rstrip('/')}/"
+
+
 def fetch(series):
     sid = str(series["id"])
     result = {"id": sid, "name": series["name"], "volume": None,
@@ -112,26 +135,27 @@ def fetch(series):
     try:
         soup = get_html(f"{BASE}/series/{sid}/list/")
         candidates = []
-        for tile in soup.select("li.m-tile"):
-            node = tile.select_one(".m-book-item__title")
-            anchor = tile.select_one(".m-book-item__title a")
-            if not node or not anchor or not anchor.get("href"):
-                continue
-            title = node.get_text(" ", strip=True)
+        products = list(series_products(soup))
+        for title, url in products:
             if "無料お試し" in title or "試し読み" in title:
                 continue
             number = volume_number(title)
             if number is not None:
-                candidates.append((number, title, urljoin(BASE, anchor["href"])))
+                candidates.append((number, title, url))
         if not candidates:
-            examples = [x.get_text(" ", strip=True)[:160] for x in soup.select("li.m-tile")[:5]]
+            examples = [title[:160] for title, _ in products[:5]]
             raise ValueError("巻数を判定できる商品がありません。候補例: " + repr(examples))
         number, title, url = max(candidates, key=lambda item: item[0])
         result.update(volume=number, title=title, url=url)
         detail = get_html(url)
         result["cover_url"] = cover_image_url(detail)
         result["release_date"] = release_date(detail)
-        result["status"] = "ok" if result["release_date"] else "date_missing"
+        if not result["release_date"]:
+            result.update(status="date_missing", error="配信開始日を取得できませんでした")
+        elif not result["cover_url"]:
+            raise ValueError("表紙を取得できませんでした")
+        else:
+            result["status"] = "ok"
     except Exception as exc:
         result["status"] = "error"
         result["error"] = str(exc)
@@ -147,6 +171,7 @@ def main(new_only=False):
 
     books = []
     checked = 0
+    succeeded = 0
     for item in series:
         sid = str(item["id"])
         if new_only and sid in old:
@@ -157,13 +182,18 @@ def main(new_only=False):
         if checked:
             time.sleep(1)
         current = fetch(item)
-        if current["status"] == "error" and sid in old:
+        if current["status"] == "ok":
+            succeeded += 1
+        elif sid in old:
             previous = old[sid]
             for field in ("volume", "title", "release_date", "url", "cover_url"):
                 current[field] = previous.get(field)
             current["status"] = "stale"
         books.append(current)
         checked += 1
+
+    if checked and not succeeded:
+        raise SystemExit(f"新刊取得: 対象{checked}作品がすべて失敗（data.json変更なし）")
 
     # Ownership-only changes do not modify latest-release data or trigger a new
     # data.json commit. Removed IDs are pruned even when no requests are made.
@@ -173,7 +203,7 @@ def main(new_only=False):
 
     output = {**prior, "updated_at": datetime.now(timezone.utc).isoformat(), "books": books}
     prior_path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"新刊取得: {checked}作品 / 登録: {len(series)}作品 / モード: {'新規のみ' if new_only else '全件'}")
+    print(f"新刊取得: {succeeded}件成功 / {checked - succeeded}件失敗 / 登録: {len(series)}作品 / モード: {'新規のみ' if new_only else '全件'}")
 
 
 if __name__ == "__main__":

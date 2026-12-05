@@ -14,7 +14,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
-from update import ROOT, BASE, get_html
+from update import ROOT, BASE, get_html, series_products
 
 MAX_BATCH_LINES = 30
 SERIES_ID_PATTERN = re.compile(r"[1-9][0-9]{0,9}")
@@ -53,7 +53,7 @@ def registration_ids(title: str, body: str) -> list[str]:
 def fetch_series_name(series_id: str) -> str:
     soup = get_html(f"{BASE}/series/{series_id}/list/")
     name = normalize_series_name(soup)
-    if not soup.select("li.m-tile .m-book-item__title"):
+    if next(series_products(soup), None) is None:
         raise ValueError(f"作品が見つかりません: {series_id} ({name})")
     return name
 
