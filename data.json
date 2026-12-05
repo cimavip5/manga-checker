@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:30:09.568761+00:00",
+  "updated_at": "2026-12-05T13:39:40.870841+00:00",
   "books": [
     {
       "id": "114834",
@@ -9,8 +9,7 @@
       "release_date": "2026-10-06",
       "url": "https://bookwalker.jp/de99c76a3f-fb57-4147-899e-adc403d1bfee/",
       "cover_url": "https://c.bookwalker.jp/6f8c7674d7af0086e547456eac01ff4/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "310137",
@@ -20,8 +19,7 @@
       "release_date": "2026-12-10",
       "url": "https://bookwalker.jp/de75e16e21-756d-4163-9853-921dc9d98f23/",
       "cover_url": "https://c.bookwalker.jp/63fc7799fa03108d5f4ba39990d24e5/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "457249",
@@ -31,8 +29,7 @@
       "release_date": "2026-10-30",
       "url": "https://bookwalker.jp/debe1a44f6-eeb2-4577-889b-5da45b2362a9/",
       "cover_url": "https://c.bookwalker.jp/5c12f00b87ee6093e94bdd8c61dc36a/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "167653",
@@ -42,8 +39,7 @@
       "release_date": "2026-10-22",
       "url": "https://bookwalker.jp/dec71824bc-7dec-4e9c-b7f7-67eee27f1b86/",
       "cover_url": "https://c.bookwalker.jp/16bcbe051fca6dbc614f55593530aa3/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "116591",
@@ -53,8 +49,7 @@
       "release_date": "2025-08-22",
       "url": "https://bookwalker.jp/de4455094d-46f1-46dc-9f49-b18f96bb50e4/",
       "cover_url": "https://c.bookwalker.jp/d93865f45f0468b9ee40b2900055d8f/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "226586",
@@ -64,8 +59,7 @@
       "release_date": "2027-01-07",
       "url": "https://bookwalker.jp/de10c83664-f529-406c-8762-393d1917c2d9/",
       "cover_url": "https://c.bookwalker.jp/72d1ed5edf653b99064170cf406f5e5/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "333311",
@@ -75,8 +69,7 @@
       "release_date": "2026-10-15",
       "url": "https://bookwalker.jp/de7a8d696b-1f1d-41fb-8542-4e2a04ba8042/",
       "cover_url": "https://c.bookwalker.jp/c4e11be69341ad9f264e4e65a7fa63e/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "336786",
@@ -86,8 +79,7 @@
       "release_date": "2026-06-26",
       "url": "https://bookwalker.jp/ded3162d6d-e5f0-422a-91e7-3e176557b0ec/",
       "cover_url": "https://c.bookwalker.jp/5659209b665a49a631420a07d532f6c/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "10368",
@@ -97,8 +89,7 @@
       "release_date": "2026-01-23",
       "url": "https://bookwalker.jp/ded0d22e6b-9e72-4bc6-b9da-b3cb9cf4048c/",
       "cover_url": "https://c.bookwalker.jp/14b3eac43bbfbaadbe468dac925948c/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "208811",
@@ -108,8 +99,7 @@
       "release_date": "2026-07-27",
       "url": "https://bookwalker.jp/deb7acd612-e3cd-4c98-a464-5cd8b0c13d77/",
       "cover_url": "https://c.bookwalker.jp/513876ebc6abf59aab4cd0f65e28d08/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "372717",
@@ -119,8 +109,7 @@
       "release_date": "2026-09-18",
       "url": "https://bookwalker.jp/deb934365b-c91f-4e5d-aa03-40188c413828/",
       "cover_url": "https://c.bookwalker.jp/e5fb8bd483912f975340b65e3b177a2/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "156133",
@@ -130,8 +119,7 @@
       "release_date": "2026-05-20",
       "url": "https://bookwalker.jp/dea0e4a8c9-bc65-4e68-a654-d5d5ade04e45/",
       "cover_url": "https://c.bookwalker.jp/c6aba3bb3cb145867949aec50f86df1/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "330641",
@@ -141,8 +129,7 @@
       "release_date": "2026-08-25",
       "url": "https://bookwalker.jp/de03cef032-9eaf-42bf-9575-be53ff228cc4/",
       "cover_url": "https://c.bookwalker.jp/2a31d5b06fa2399cbf46afa5660ac42/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "155380",
@@ -152,19 +139,17 @@
       "release_date": "2026-04-03",
       "url": "https://bookwalker.jp/de5dc7b254-354c-4653-b793-76267d78bbd0/",
       "cover_url": "https://c.bookwalker.jp/2b808f11b50443ac81460f21789e829/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "206645",
       "name": "SPY×FAMILY（ジャンプコミックスDIGITAL）",
       "volume": 18,
-      "title": "SPYГ—FAMILY 18",
+      "title": "SPY×FAMILY 18",
       "release_date": "2026-11-04",
       "url": "https://bookwalker.jp/dec1cad0ae-82c1-4be3-b6da-2724bb9bc638/",
       "cover_url": "https://c.bookwalker.jp/c381506e0bab39b81c485164fe98772/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "260459",
@@ -174,8 +159,7 @@
       "release_date": "2025-12-18",
       "url": "https://bookwalker.jp/de249406a2-a2c7-4609-9ab3-096afdd23235/",
       "cover_url": "https://c.bookwalker.jp/2bbdd3cbc609e78802441d3bb62eb1d/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "293449",
@@ -185,8 +169,7 @@
       "release_date": "2026-10-23",
       "url": "https://bookwalker.jp/de6ed94ad3-32ca-42ec-865e-641af70363a6/",
       "cover_url": "https://c.bookwalker.jp/db4156b4cba367a6924c37e2790a112/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "214454",
@@ -196,8 +179,7 @@
       "release_date": "2026-08-12",
       "url": "https://bookwalker.jp/de14369328-027b-4664-b04b-160f70eff108/",
       "cover_url": "https://c.bookwalker.jp/d7d15d2e380e87b3a6475d491beba9b/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "142109",
@@ -207,8 +189,7 @@
       "release_date": "2025-07-25",
       "url": "https://bookwalker.jp/deec6d8497-6ced-4dd5-975c-a2d2c269b2af/",
       "cover_url": "https://c.bookwalker.jp/0a5a613139b6529355474e03228008c/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "450961",
@@ -218,8 +199,7 @@
       "release_date": "2026-10-22",
       "url": "https://bookwalker.jp/deae476c11-afd7-465a-b239-edc638ecfe76/",
       "cover_url": "https://c.bookwalker.jp/fae26d38904f6dbb204de204aaf28b6/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "453724",
@@ -229,8 +209,7 @@
       "release_date": "2026-02-20",
       "url": "https://bookwalker.jp/de327aed96-8de9-4e38-94e4-8815d4994b52/",
       "cover_url": "https://c.bookwalker.jp/95a380def47d4988854209fc7ef9419/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "292654",
@@ -240,8 +219,7 @@
       "release_date": "2025-01-10",
       "url": "https://bookwalker.jp/de0db14459-af7e-41c4-873d-45e24c9d3431/",
       "cover_url": "https://c.bookwalker.jp/29d29eadc96b92a2c04d18b601ce531/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "254814",
@@ -251,8 +229,7 @@
       "release_date": "2026-11-12",
       "url": "https://bookwalker.jp/de52be90e7-6147-47fe-a33b-2e924e9e286c/",
       "cover_url": "https://c.bookwalker.jp/6bfd7004f624a38c98416fd0d405112/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "342032",
@@ -262,8 +239,7 @@
       "release_date": "2026-07-23",
       "url": "https://bookwalker.jp/de373f4e62-e52c-4ff6-81fc-cd7ae0e9a9b2/",
       "cover_url": "https://c.bookwalker.jp/e0cb205ce16368a4f145f9b9ee826c7/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "78265",
@@ -273,8 +249,7 @@
       "release_date": "2018-08-01",
       "url": "https://bookwalker.jp/de54a3c91e-e32e-4dfe-8448-64e7c7ce36a4/",
       "cover_url": "https://c.bookwalker.jp/5070503/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "310135",
@@ -284,8 +259,7 @@
       "release_date": "2025-09-15",
       "url": "https://bookwalker.jp/de6886f92b-fb3a-49f9-8db9-88d2c96879d1/",
       "cover_url": "https://c.bookwalker.jp/ff3a55f8f69cce8280457c9537bd407/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "310136",
@@ -295,8 +269,7 @@
       "release_date": "2026-07-15",
       "url": "https://bookwalker.jp/deded6b07f-549e-4e81-ade8-83fe2d418a92/",
       "cover_url": "https://c.bookwalker.jp/36d50d2ffb0b229d1948d965ed7a135/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "574871",
@@ -306,8 +279,7 @@
       "release_date": "2027-01-10",
       "url": "https://bookwalker.jp/dea8084102-7d5b-4b1d-afd6-f8d1176853dc/",
       "cover_url": "https://c.bookwalker.jp/9614dfb8a73302a8984f9ecd348b5bd/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "497094",
@@ -317,8 +289,7 @@
       "release_date": "2027-01-07",
       "url": "https://bookwalker.jp/de97196506-0a6c-4142-bf76-46a34729e6e2/",
       "cover_url": "https://c.bookwalker.jp/fbba819eed55fa8eb4472a8ffbcc202/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "336111",
@@ -328,8 +299,7 @@
       "release_date": "2026-02-15",
       "url": "https://bookwalker.jp/ded0183084-670a-42ab-ae25-a6778644ac42/",
       "cover_url": "https://c.bookwalker.jp/cb9e6597578ef383bc42b0a3b218a9f/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "537361",
@@ -339,8 +309,7 @@
       "release_date": "2026-05-15",
       "url": "https://bookwalker.jp/de401ff64c-ef44-4dbd-bf1c-47bc6b046271/",
       "cover_url": "https://c.bookwalker.jp/7828b866c987cd9ae64349ba363f580/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "299274",
@@ -350,8 +319,7 @@
       "release_date": "2026-11-27",
       "url": "https://bookwalker.jp/de7c271bf7-c034-4333-90fa-74f8dd0ffbd8/",
       "cover_url": "https://c.bookwalker.jp/1defe2f8da8225a9df409cb778ef054/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "173879",
@@ -361,8 +329,7 @@
       "release_date": "2026-11-20",
       "url": "https://bookwalker.jp/de015b64c0-17cf-44b2-89fd-b2f5dd456015/",
       "cover_url": "https://c.bookwalker.jp/f41900d60594ba9cc645d62df718518/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "371292",
@@ -372,8 +339,7 @@
       "release_date": "2026-11-08",
       "url": "https://bookwalker.jp/de268803f6-c72d-4c19-87ba-0d08e9afb052/",
       "cover_url": "https://c.bookwalker.jp/6a83be1169f11792b745303d7d64b52/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "426189",
@@ -383,8 +349,7 @@
       "release_date": "2026-12-17",
       "url": "https://bookwalker.jp/de658dfef1-5f86-4b51-8e48-ab80e7fb6d9e/",
       "cover_url": "https://c.bookwalker.jp/2767d996936c4ebd58427fe6a7b2f70/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "13152",
@@ -394,8 +359,7 @@
       "release_date": "2026-07-03",
       "url": "https://bookwalker.jp/de9abb33d6-040a-4d6d-b0d0-2336f6df2b30/",
       "cover_url": "https://c.bookwalker.jp/9aee0a5cfb1c8887064a62c1a98d61c/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "465346",
@@ -404,9 +368,8 @@
       "title": "ひねくれ騎士とふわふわ姫様　古城暮らしと小さなおうち 5巻",
       "release_date": "2026-12-11",
       "url": "https://bookwalker.jp/de68686eb1-aaed-44ea-973f-ff88a2cc17f0/",
-      "cover_url": "https://c.bookwalker.jp/05ff93ed4092b58dfa4f3d633f4171d/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "cover_url": "https://c.bookwalker.jp/e88189260c5b698af54b6e4d1318637/t_700x780.jpg",
+      "status": "ok"
     },
     {
       "id": "207639",
@@ -416,8 +379,7 @@
       "release_date": "2024-06-15",
       "url": "https://bookwalker.jp/decaffa95f-cd69-49da-ba1d-5ebfafafb99e/",
       "cover_url": "https://c.bookwalker.jp/16aca0df74a8f8b22543227789819ea/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "525838",
@@ -427,8 +389,7 @@
       "release_date": "2026-03-30",
       "url": "https://bookwalker.jp/de7fdeba5e-228c-40a2-82bb-718badab393f/",
       "cover_url": "https://c.bookwalker.jp/ef8fae9195c8e88bda40ddb5934bec7/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "107379",
@@ -438,8 +399,7 @@
       "release_date": "2026-04-20",
       "url": "https://bookwalker.jp/dea95a2bd9-3787-47ba-9ea4-8a1f8e48dc3e/",
       "cover_url": "https://c.bookwalker.jp/b412d13e5af9c895b74b667de6c4694/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "385155",
@@ -449,8 +409,7 @@
       "release_date": "2026-06-23",
       "url": "https://bookwalker.jp/de1ba8287f-9b3b-41ef-b1e9-27621e93c0e1/",
       "cover_url": "https://c.bookwalker.jp/19330ea50fe75bb02f46861923062ad/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "560380",
@@ -460,8 +419,7 @@
       "release_date": "2026-11-06",
       "url": "https://bookwalker.jp/de9a87086b-02df-4468-8545-b3f6fd8a0137/",
       "cover_url": "https://c.bookwalker.jp/39146a2f5e0f6294b7453d48711980b/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "383498",
@@ -471,8 +429,7 @@
       "release_date": "2026-08-07",
       "url": "https://bookwalker.jp/debf08ab3f-5935-4fcb-a0ea-dcc718cb76e1/",
       "cover_url": "https://c.bookwalker.jp/4265f89dd3a3679c5d4daf800ab506e/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "317095",
@@ -482,8 +439,7 @@
       "release_date": "2026-05-27",
       "url": "https://bookwalker.jp/de29bb099c-10d9-4392-9ffb-d53e9ec993d2/",
       "cover_url": "https://c.bookwalker.jp/2b378831d0b4e399204dc0c6f237e10/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "442036",
@@ -493,8 +449,7 @@
       "release_date": "2025-08-27",
       "url": "https://bookwalker.jp/deb53f7ab0-6721-4b71-bcc4-52e2ff079acd/",
       "cover_url": "https://c.bookwalker.jp/a7c1968ed8139fb4de4fb387eb03f42/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "74772",
@@ -504,8 +459,7 @@
       "release_date": "2026-06-15",
       "url": "https://bookwalker.jp/dec329788f-7280-4f53-89af-267ff3e80ba8/",
       "cover_url": "https://c.bookwalker.jp/3f4cf93ecb24839d124e2de63aa3c77/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "390226",
@@ -515,8 +469,7 @@
       "release_date": "2026-11-20",
       "url": "https://bookwalker.jp/de5e488fbc-2adc-4381-ad5a-bf6bb229becd/",
       "cover_url": "https://c.bookwalker.jp/e71bc0ad4700b6a0114c6cab60e9c93/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "394276",
@@ -526,8 +479,7 @@
       "release_date": "2026-08-08",
       "url": "https://bookwalker.jp/de5efa18e8-a89c-459a-9494-94640d3563ac/",
       "cover_url": "https://c.bookwalker.jp/bf4bc9e092cf89b4974df45010e1399/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "353912",
@@ -537,8 +489,7 @@
       "release_date": "2026-11-12",
       "url": "https://bookwalker.jp/dea6b3a276-92df-4725-a955-99bdf2bfa24b/",
       "cover_url": "https://c.bookwalker.jp/89ecb86427efae86e24e3e829e51a0e/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "501737",
@@ -548,8 +499,7 @@
       "release_date": "2026-09-16",
       "url": "https://bookwalker.jp/def0d5ee60-e84a-43a7-b9ef-bef00ac394a8/",
       "cover_url": "https://c.bookwalker.jp/76dd765c6094a0a3bd4ce0fb95f77a8/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "594638",
@@ -559,8 +509,7 @@
       "release_date": "2026-07-15",
       "url": "https://bookwalker.jp/de77abaa9c-39bd-4be9-acee-3dfe712434df/",
       "cover_url": "https://c.bookwalker.jp/97d3b611d0a9a4a2eb47f0e8803fd3c/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "526473",
@@ -570,8 +519,7 @@
       "release_date": "2026-10-10",
       "url": "https://bookwalker.jp/deda65ae59-c638-4cbb-90ff-a0f6c0d2d1d9/",
       "cover_url": "https://c.bookwalker.jp/478fd98cae1a319d00417446470911c/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "293185",
@@ -581,8 +529,7 @@
       "release_date": "2026-11-30",
       "url": "https://bookwalker.jp/dea4478f38-e1f3-4431-b4d6-c8e296708d82/",
       "cover_url": "https://c.bookwalker.jp/639a3d59a71c36a88241fe8155f8d35/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "344741",
@@ -592,8 +539,7 @@
       "release_date": "2026-10-28",
       "url": "https://bookwalker.jp/de936bf25f-b085-4ab2-a78e-cf3b07359301/",
       "cover_url": "https://c.bookwalker.jp/6bc6a9223848149f044aed6e510fe6a/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     },
     {
       "id": "230973",
@@ -603,8 +549,7 @@
       "release_date": "2026-07-22",
       "url": "https://bookwalker.jp/ded5462d5c-db05-4750-a7ca-889730aeef05/",
       "cover_url": "https://c.bookwalker.jp/7cc98940772a24992541a8872452971/t_700x780.jpg",
-      "status": "stale",
-      "error": "巻数を判定できる商品がありません。候補例: []"
+      "status": "ok"
     }
   ]
 }
