@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:56:35.051669+00:00",
+  "updated_at": "2026-12-08T06:47:36.388139+00:00",
   "books": [
     {
       "id": "114834",
@@ -204,11 +204,11 @@
     {
       "id": "453724",
       "name": "ニセモノの錬金術師（MFC）",
-      "volume": 5,
-      "title": "ニセモノの錬金術師　5",
-      "release_date": "2026-02-20",
-      "url": "https://bookwalker.jp/de327aed96-8de9-4e38-94e4-8815d4994b52/",
-      "cover_url": "https://c.bookwalker.jp/95a380def47d4988854209fc7ef9419/t_700x780.jpg",
+      "volume": 6,
+      "title": "ニセモノの錬金術師　6",
+      "release_date": "2026-12-23",
+      "url": "https://bookwalker.jp/deb4bdd54c-b4bd-40f8-ac61-fc8d3bd16e99/",
+      "cover_url": "https://c.bookwalker.jp/a7e52b82e0d68a8aec47c668f911411/t_700x780.jpg",
       "status": "ok"
     },
     {
@@ -404,11 +404,11 @@
     {
       "id": "385155",
       "name": "魔術師クノンは見えている（MFコミックス　アライブシリーズ）",
-      "volume": 8,
-      "title": "魔術師クノンは見えている　８",
-      "release_date": "2026-06-23",
-      "url": "https://bookwalker.jp/de1ba8287f-9b3b-41ef-b1e9-27621e93c0e1/",
-      "cover_url": "https://c.bookwalker.jp/19330ea50fe75bb02f46861923062ad/t_700x780.jpg",
+      "volume": 9,
+      "title": "魔術師クノンは見えている　９",
+      "release_date": "2026-12-22",
+      "url": "https://bookwalker.jp/de8b50c137-16a5-4b96-85cc-087dc9c567fb/",
+      "cover_url": "https://c.bookwalker.jp/1338cc0787e026bf6149288a6c23cf4/t_700x780.jpg",
       "status": "ok"
     },
     {
