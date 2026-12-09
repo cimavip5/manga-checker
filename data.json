@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T04:52:08.305926+00:00",
+  "updated_at": "2026-12-09T10:16:20.171166+00:00",
   "books": [
     {
       "id": "114834",
@@ -549,6 +549,16 @@
       "release_date": "2026-07-22",
       "url": "https://bookwalker.jp/ded5462d5c-db05-4750-a7ca-889730aeef05/",
       "cover_url": "https://c.bookwalker.jp/7cc98940772a24992541a8872452971/t_700x780.jpg",
+      "status": "ok"
+    },
+    {
+      "id": "250123",
+      "name": "最弱テイマーはゴミ拾いの旅を始めました。@COMIC",
+      "volume": 9,
+      "title": "最弱テイマーはゴミ拾いの旅を始めました。@COMIC 第9巻",
+      "release_date": "2026-12-15",
+      "url": "https://bookwalker.jp/de54bf0927-5017-44eb-b6a7-c5edc32bbc8c/",
+      "cover_url": "https://c.bookwalker.jp/c7653ddf6ea96697154989685eda45c/t_700x780.jpg",
       "status": "ok"
     }
   ]
