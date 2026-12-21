@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:40:25.416751+00:00",
+  "updated_at": "2026-12-21T09:49:10.874469+00:00",
   "books": [
     {
       "id": "114834",
@@ -559,6 +559,26 @@
       "release_date": "2026-12-15",
       "url": "https://bookwalker.jp/de54bf0927-5017-44eb-b6a7-c5edc32bbc8c/",
       "cover_url": "https://c.bookwalker.jp/c7653ddf6ea96697154989685eda45c/t_700x780.jpg",
+      "status": "ok"
+    },
+    {
+      "id": "505325",
+      "name": "レベル0の無能探索者と蔑まれても実は世界最強です（電撃コミックスNEXT）",
+      "volume": 4,
+      "title": "レベル0の無能探索者と蔑まれても実は世界最強です 4 ～探索ランキング1位は謎の人～",
+      "release_date": "2026-12-10",
+      "url": "https://bookwalker.jp/de0998a332-f29b-4737-9efe-d03da8bdd643/",
+      "cover_url": "https://c.bookwalker.jp/bbe174ac6593998dbf4eb1c3e6073b0/t_700x780.jpg",
+      "status": "ok"
+    },
+    {
+      "id": "547655",
+      "name": "本好きの下剋ハンネローレの貴族院五年生",
+      "volume": 2,
+      "title": "本好きの下剋上 ～ハンネローレの貴族院五年生～ 「恋してみたいお姫様 2」",
+      "release_date": "2026-10-15",
+      "url": "https://bookwalker.jp/def77b0965-a2b8-48f3-9b50-25572cb8d9b3/",
+      "cover_url": "https://c.bookwalker.jp/dd36108bf59317b9534f6ec96cbe461/t_700x780.jpg",
       "status": "ok"
     }
   ]
